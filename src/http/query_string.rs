@@ -40,5 +40,6 @@ impl<'buf> From<&'buf str> for QueryString<'buf> {
 
         QueryString { data }
     }
+    }
 }
 
