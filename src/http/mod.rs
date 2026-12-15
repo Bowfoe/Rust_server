@@ -1,6 +1,6 @@
 pub use method::Method;
 pub use request::Request;
-pu use request::ParseError;
+pub use request::ParseError;
 
 pub mod request;
 pub mod method;
