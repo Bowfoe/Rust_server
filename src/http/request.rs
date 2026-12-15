@@ -44,6 +44,8 @@ use super::query_string::QueryString;
             method,
         
         })
+    }
+}
 
     fn get_next_word(request: &str) -> Option<(&str, &str)> {
         for (i, c) in request.chars().enumerate() {
@@ -53,8 +55,7 @@ use super::query_string::QueryString;
             }
         None
         }
-    }
-}
+  
 
 
     pub enum ParseError {
