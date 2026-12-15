@@ -1,5 +1,6 @@
 use std::str::fromStr;
 
+#[derive(Debug)]
 pub enum Method {
             GET,
             POST,
