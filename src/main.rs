@@ -1,5 +1,6 @@
 #![allow(dead_code)]
-
+// to do header method controls for response and request!
+// apply multithreads!
 use crate::http::website_handler::WebsiteHandler;
 use crate::server::Server;
 use std::env;
